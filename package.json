@@ -1,7 +1,7 @@
 {
   "name": "yapp",
   "author": "James Smith",
-  "version": "5.1.445",
+  "version": "5.1.446",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/yapp",
   "description": "Yapp;s Another Pretty Printer.",
@@ -14,10 +14,10 @@
     "easy-richtextarea": "^4.0.368",
     "easy-with-style": "^3.0.614",
     "necessary": "^17.7.2",
-    "occam-grammar-utilities": "^8.1.238",
+    "occam-grammar-utilities": "^8.1.240",
     "occam-lexers": "^24.0.22",
-    "occam-parsers": "^24.0.77",
-    "occam-query": "^4.1.285"
+    "occam-parsers": "^24.0.80",
+    "occam-query": "^4.1.287"
   },
   "devDependencies": {
     "@swc/core": "1.13.20",
