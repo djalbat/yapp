@@ -1,7 +1,7 @@
 {
   "name": "yapp",
   "author": "James Smith",
-  "version": "5.1.463",
+  "version": "5.1.464",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/yapp",
   "description": "Yapp;s Another Pretty Printer.",
@@ -23,9 +23,9 @@
     "@swc/core": "1.13.20",
     "esbuild": "0.11.14",
     "easy-layout": "^6.0.382",
-    "express": "^4.17.1",
     "juxtapose": "^4.0.147",
     "lively-cli": "^3.0.3",
+    "subservience": "^1.0.2",
     "watchful-cli": "^1.7.102"
   },
   "scripts": {
